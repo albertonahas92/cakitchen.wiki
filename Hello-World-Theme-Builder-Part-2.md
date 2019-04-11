@@ -16,8 +16,7 @@ new field()
 ```
 > Which describes a new property named `logo-circular-crop`, of the type Boolean.
 
-3. This newly added property will make the logo circular.
-To handle this from javascript navigate to `branding\themes\seattle` inside the folder `shortpoint-adapters` and put the following code in `theme.js` inside `create` function:
+3. To handle this from javascript navigate to `branding\themes\seattle` inside the folder `shortpoint-adapters` and put the following code in `theme.js` inside `create` function:
 
 ```js
 this.onUpdate('logo-circular-crop', this.updateLogoCircularCropping, this);
