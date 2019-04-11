@@ -21,7 +21,7 @@ new field()
 ```
 > Which describes a new property named `logo-hue-rotate`, of the type range slider from 0 to 360.
 
-3. This newly added property should change our logo hue by the same degree of the slider's value, to do this we should navigate to `branding\themes\seattle\top-bar-header` inside the folder `shortpoint-adapters` and put the following code:
+3. This newly added property should change our logo hue by the same degree of the slider's value, to do this we should navigate to `branding\themes\seattle\top-bar-header` inside the folder `shortpoint-adapters` and put the following code inside `logo.css`:
 
 ```css
 @if $logo-hue-rotate != null {
