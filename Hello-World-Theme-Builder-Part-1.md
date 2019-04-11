@@ -1,4 +1,4 @@
-The purpose of this example is to add a new property to the ShortPoint Theme Builder and handle it's changes from css.
+The purpose of this example is to add a new property to the ShortPoint Theme Builder and handle its changes from CSS.
 
 ### Add a new property to theme builder
 ---
