@@ -21,7 +21,7 @@ new field()
 ```js
 this.onUpdate('logo-circular-crop', this.updateLogoCircularCropping, this);
 ```
-Scroll down and add the following code:
+* Scroll down and add the following code:
 
 ```js
 updateLogoCircularCropping: function (crop) {
@@ -31,7 +31,7 @@ updateLogoCircularCropping: function (crop) {
 	else if (!crop && this.$logoImg.parent().hasClass('circularCrop')) { this.$logoImg.unwrap(); }
 },
 ```
-Navigate to `branding\themes\seattle\top-bar-header` and define the class `circularCrop` inside the file `logo.css`
+* Navigate to `branding\themes\seattle\top-bar-header` and define the class `circularCrop` inside the file `logo.css`
 
 ```css
 .circularCrop {
@@ -39,7 +39,7 @@ Navigate to `branding\themes\seattle\top-bar-header` and define the class `circu
   height: 60px;
   border-radius: 50%;
   overflow: hidden;
-  display: inline-flex;
+  display: flex;
 }
 ```
 
