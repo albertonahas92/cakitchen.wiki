@@ -36,11 +36,11 @@ Navigate to `branding\themes\seattle\top-bar-header` and define the class `circu
 
 ```css
 .circularCrop {
-  width:60px;
-  height:60px;
-  border-radius:50%;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
   overflow: hidden;
-  display:flex;
+  display: inline-flex;
 }
 ```
 
