@@ -35,7 +35,7 @@ updateLogoCircularCropping: function (crop) {
 Navigate to `branding\themes\seattle\top-bar-header` and define the class `circularCrop` inside the file `logo.css`
 
 ```css
-.circularCrop{
+.circularCrop {
   width:60px;
   height:60px;
   border-radius:50%;
